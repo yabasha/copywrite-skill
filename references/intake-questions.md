@@ -1,6 +1,6 @@
 # Intake Interview Questions
 
-Run this interview before writing any copy. Use AskUserQuestion for each unanswered question. Skip questions the user has already provided answers to.
+Run this interview before writing any copy. Ask the user each unanswered question. Skip questions the user has already provided answers to.
 
 ## Core Questions (Always Ask)
 
@@ -22,7 +22,7 @@ Run this interview before writing any copy. Use AskUserQuestion for each unanswe
 
 ## Intake Rules
 
-- Ask 3-4 questions at a time using AskUserQuestion, not all 12 at once.
+- Ask 3-4 questions at a time, not all 12 at once.
 - Group logically: product + audience first, then positioning + goals, then platform + proof.
 - If the user provides a brief or document, extract answers and confirm gaps only.
 - Store all answers as context for every subsequent step.

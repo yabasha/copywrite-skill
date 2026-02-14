@@ -1,10 +1,10 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+This file provides guidance to AI code assistants when working with code in this repository.
 
 ## Overview
 
-This repository contains a single Claude Code skill defined in `SKILL.md`. A skill is a markdown file with YAML frontmatter (`name`, `description`) followed by instructions that Claude Code follows when the skill is invoked.
+This repository contains a single AI assistant skill defined in `SKILL.md`. A skill is a markdown file with YAML frontmatter (`name`, `description`) followed by instructions that the assistant follows when the skill is invoked.
 
 ## Structure
 

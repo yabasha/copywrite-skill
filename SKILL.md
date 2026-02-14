@@ -13,7 +13,7 @@ Follow these 8 steps in order for every piece of copy.
 
 ### Step 1: Intake Interview
 
-Run the comprehensive intake from `references/intake-questions.md`. Use AskUserQuestion to gather:
+Run the comprehensive intake from `references/intake-questions.md`. Ask the user to gather:
 - Product, audience, pain point, differentiator
 - Competitors and their messaging
 - Growth stage, goal, brand voice, platform
